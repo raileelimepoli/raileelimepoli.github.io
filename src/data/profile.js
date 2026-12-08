@@ -2,6 +2,7 @@ export const skills = [
   {
     id: "web",
     title: "Web & interface",
+    icon: "code",
     items: [
       "HTML5",
       "CSS3",
@@ -15,28 +16,40 @@ export const skills = [
   {
     id: "data",
     title: "Programming & data",
+    icon: "book",
     items: ["Python", "Dart / Flutter", "Arduino C/C++", "SQL & databases"],
   },
   {
     id: "systems",
     title: "Systems & hardware",
+    icon: "chip",
     items: ["Arduino / IoT", "Microsoft Azure", "Cisco Packet Tracer"],
   },
   {
     id: "tools",
     title: "Tools & workflow",
+    icon: "check",
     items: ["Git & GitHub", "VS Code", "Chrome DevTools"],
   },
 ];
 export const credentials = [
   {
+    id: "apc",
+    title: "Asia Pacific College",
+    issuer: "BS Information Technology · Third year",
+    detail: "Currently studying",
+    icon: "book",
+  },
+  {
     id: "ll01",
+    icon: "check",
     title: "HTML, CSS, and JavaScript: Building the Web",
     issuer: "LinkedIn Learning",
     detail: "Course completion",
   },
   {
     id: "ll02",
+    icon: "check",
     title: "Learning Git and GitHub",
     issuer: "LinkedIn Learning",
     detail: "December 2026 · Course completion",

@@ -1,8 +1,10 @@
 import { useState, useRef } from "react";
 import Icon from "./Icon";
 const links = [
-  { id: "home", label: "Home" },
   { id: "work", label: "Work" },
+  { id: "about", label: "About" },
+  { id: "skills", label: "Skills" },
+  { id: "contact", label: "Contact" },
 ];
 export default function Navbar({ theme, toggleTheme }) {
   const [open, setOpen] = useState(false);
@@ -15,7 +17,7 @@ export default function Navbar({ theme, toggleTheme }) {
           menuButton.current?.focus();
         }
       }}
-      className="site-header sticky top-0 z-20 border-b border-line bg-white/95 dark:bg-[#0b0e14]/95"
+      className="site-header sticky top-0 z-20 border-b border-line bg-canvas/95"
     >
       <div className="shell flex h-[var(--header-height)] items-center justify-between">
         <a

@@ -22,23 +22,14 @@ export default function Hero() {
         </p>
         <p className="max-w-[485px] text-sm/relaxed text-muted md:text-[15px]">
           A third-year Information Technology student at Asia Pacific College,
-          exploring web development, connected systems and the possibilities of
-          AI.
+          learning through hands-on coursework.
         </p>
         <div className="flex flex-wrap items-center gap-3 mt-7">
-          <a
-            className="primary-button"
-            href="#work"
-          >
+          <a className="primary-button" href="#work">
             Explore my work <Icon name="arrow" />
           </a>
-          <a
-            className="secondary-button"
-            href="https://github.com/raileelimepoli"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View GitHub <Icon name="arrow" />
+          <a className="secondary-button" href="#about">
+            A little about me <Icon name="down" />
           </a>
         </div>
       </div>
