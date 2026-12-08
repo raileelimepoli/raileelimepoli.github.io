@@ -28,17 +28,17 @@ export default function Hero() {
         <div className="flex flex-wrap items-center gap-3 mt-7">
           <a
             className="primary-button"
+            href="#work"
+          >
+            Explore my work <Icon name="arrow" />
+          </a>
+          <a
+            className="secondary-button"
             href="https://github.com/raileelimepoli"
             target="_blank"
             rel="noopener noreferrer"
           >
             View GitHub <Icon name="arrow" />
-          </a>
-          <a
-            className="secondary-button"
-            href="mailto:rapolicarpio@student.apc.edu.ph"
-          >
-            Contact me <Icon name="mail" />
           </a>
         </div>
       </div>

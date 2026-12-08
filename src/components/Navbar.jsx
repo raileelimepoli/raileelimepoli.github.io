@@ -1,6 +1,9 @@
 import { useState, useRef } from "react";
 import Icon from "./Icon";
-const links = [{ id: "home", label: "Home" }];
+const links = [
+  { id: "home", label: "Home" },
+  { id: "work", label: "Work" },
+];
 export default function Navbar({ theme, toggleTheme }) {
   const [open, setOpen] = useState(false);
   const menuButton = useRef(null);
