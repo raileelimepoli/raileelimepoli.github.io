@@ -166,31 +166,8 @@
   .secondary-button {
     @apply border-control bg-transparent text-ink hover:border-accent hover:bg-soft hover:text-accent;
   }
-  .identity-panel {
-    aspect-ratio: 1/0.66;
-  }
   .identity-art {
     min-height: 140px;
-  }
-  .monogram {
-    @apply relative z-10 font-display text-[132px] font-bold leading-none tracking-[-.16em] text-accent;
-    transform: translateX(-0.1em);
-  }
-  .monogram span {
-    @apply text-ink;
-  }
-  .orbit {
-    @apply absolute aspect-square w-3/4 rounded-full border border-decor;
-    transform: rotate(-30deg) scaleY(0.45);
-  }
-  .orbit-2 {
-    transform: rotate(30deg) scaleY(0.45);
-  }
-  .orbit-3 {
-    transform: rotate(90deg) scaleY(0.45);
-  }
-  .orbit-dot {
-    @apply absolute left-[22%] top-[27%] size-[11px] rounded-full bg-accent;
   }
   .panel-bottom strong {
     @apply block text-[15px] font-semibold;
@@ -210,9 +187,6 @@
     }
     .identity-art {
       min-height: 190px;
-    }
-    .monogram {
-      font-size: clamp(100px, 15vw, 195px);
     }
   }
   .section-head h2 {
@@ -267,8 +241,6 @@
   .project-visual {
     @apply relative flex min-h-[215px] flex-col justify-between overflow-hidden p-3.5 md:min-h-[230px] md:p-5 lg:min-h-[260px];
     aspect-ratio: 1.6;
-    color: #173c2b;
-    background: #dceee3;
   }
   @media (min-width: 768px) {
     .project-visual {
@@ -280,29 +252,9 @@
       aspect-ratio: 16/9;
     }
   }
-  .project-visual.receipt {
-    background: #e1edff;
-    color: #1e3d6d;
-  }
-  .project-visual.hardware {
-    background: #d9f1f7;
-    color: #12505d;
-  }
   .project-visual.research {
     background: #eeebff;
     color: #49366a;
-  }
-  .dark .project-visual.store {
-    background: #173c2b;
-    color: #dceee3;
-  }
-  .dark .project-visual.receipt {
-    background: #1c3152;
-    color: #e1edff;
-  }
-  .dark .project-visual.hardware {
-    background: #15343d;
-    color: #d9f1f7;
   }
   .dark .project-visual.research {
     background: #33294b;
@@ -318,50 +270,6 @@
   .visual-center {
     @apply grid min-w-0 flex-1 place-content-center gap-3 text-center;
   }
-  .visual-brand {
-    @apply font-display text-[clamp(39px,5vw,63px)] font-bold leading-none tracking-[-.08em];
-  }
-  .visual-brand span {
-    color: #528462;
-  }
-  .dark .visual-brand span {
-    color: #9cc9ae;
-  }
-  .flow-diagram {
-    @apply grid grid-cols-2 gap-1.5 md:grid-cols-4;
-  }
-  .flow-box {
-    @apply flex flex-col gap-0.5 rounded-[5px] border border-[#a7c8b3] bg-[#f6faf6] px-2 py-2 text-[10px] font-semibold leading-tight text-[#173c2b];
-  }
-  .flow-box span {
-    @apply font-mono text-[9px] text-[#416b50];
-  }
-  .receipt-paper {
-    @apply bg-white px-5 py-3.5 text-left text-[9px] text-[#1e3d6d];
-    width: min(230px, 100%);
-    box-shadow: 0 10px 26px #29456c25;
-    transform: rotate(-3deg);
-  }
-  .receipt-brand {
-    @apply font-display text-4xl font-bold leading-none tracking-[-.08em] text-[#233e65];
-  }
-  .receipt-brand span,
-  .receipt-item span {
-    color: #2465dc;
-  }
-  .receipt-line {
-    @apply my-1.5 border-t border-dashed border-[#6b84a8];
-  }
-  .receipt-item {
-    @apply flex justify-between gap-2.5;
-  }
-  .hardware-icon {
-    @apply m-auto grid size-[86px] place-items-center rounded-[18px] border border-[#4b9baa] bg-[#eefcfe] text-[#12505d];
-  }
-  .hardware-visual .hardware-title {
-    @apply font-display text-[25px] leading-[1.13] tracking-[-.045em];
-  }
-  .hardware-visual p,
   .research-visual p {
     @apply text-xs;
   }

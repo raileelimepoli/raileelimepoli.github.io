@@ -212,7 +212,7 @@ export default function ProjectsSection() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {labs.map(({ id, title, subject, description, tags }) => (
               <article
-                className="lab-card rounded-[10px] border border-line bg-surface p-5 transition hover:-translate-y-0.5 hover:border-control"
+                className="lab-card rounded-[10px] border border-line bg-surface p-5"
                 key={id}
               >
                 <span className="eyebrow">{subject}</span>

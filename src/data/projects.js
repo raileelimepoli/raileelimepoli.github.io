@@ -1,7 +1,6 @@
 export const categories = [
   "All",
   "Web & Mobile",
-  "IoT & Hardware",
   "Data & Research",
   "Cloud & Networking",
 ];
@@ -14,7 +13,32 @@ export const projects = [
     subtitle: "Store management web app",
     category: "Web & Mobile",
     type: "Individual rebuild · WEBPROG",
-    visual: "store",
+    screenshots: [
+      {
+        id: "dashboard",
+        src: "/images/tindatrack-dashboard.png",
+        label: "Dashboard",
+        alt: "TindaTrack dashboard with sample store metrics and quick actions",
+        width: 1440,
+        height: 1142,
+      },
+      {
+        id: "inventory",
+        src: "/images/tindatrack-inventory.png",
+        label: "Inventory",
+        alt: "TindaTrack inventory with product cards, search and stock filters",
+        width: 1440,
+        height: 900,
+      },
+      {
+        id: "pos",
+        src: "/images/tindatrack-pos.png",
+        label: "Point of sale",
+        alt: "TindaTrack point of sale with sample products, cart and payment options",
+        width: 1440,
+        height: 1334,
+      },
+    ],
     description:
       "A store management interface that brings inventory, sales and customer credit into a connected workflow.",
     tags: ["React", "Vite", "Tailwind CSS", "JavaScript"],
@@ -58,7 +82,24 @@ export const projects = [
     subtitle: "Daily expense tracker",
     category: "Web & Mobile",
     type: "Individual web app · WEBPROG",
-    visual: "receipt",
+    screenshots: [
+      {
+        id: "desktop",
+        src: "/images/sukli-desktop.png",
+        label: "Desktop",
+        alt: "Sukli expense tracker showing sample expenses, a receipt and spending breakdown",
+        width: 1440,
+        height: 1000,
+      },
+      {
+        id: "mobile",
+        src: "/images/sukli-mobile.png",
+        label: "Mobile",
+        alt: "Sukli expense tracker in a narrow mobile layout",
+        width: 390,
+        height: 1590,
+      },
+    ],
     description:
       "A small expense tracker with a receipt-inspired interface, built around JavaScript array methods and DOM interactions.",
     tags: ["HTML", "CSS", "JavaScript"],
@@ -72,50 +113,34 @@ export const projects = [
     links: [],
   },
   {
-    id: "library-noise",
-    number: "03",
-    title: "Smart Library Noise Manager",
-    subtitle: "Embedded systems project",
-    category: "IoT & Hardware",
-    type: "Academic project · PEMBEDS",
-    visual: "hardware",
-    description:
-      "An Arduino Uno R4 WiFi project focused on monitoring noise in a library environment.",
-    tags: ["Arduino Uno R4 WiFi", "Arduino C/C++"],
-    details:
-      "An embedded systems project completed as part of PEMBEDS coursework.",
-    features: [],
-    links: [],
-    summaryOnly: true,
-  },
-  {
     id: "air-quality",
-    number: "04",
+    number: "03",
     title: "Indoor Air Quality Research",
     subtitle: "Comparative particulate matter study",
     category: "Data & Research",
-    type: "Academic research · QUAMET",
+    type: "Group leader · QUAMET 1 · 2026",
     visual: "research",
     description:
-      "A comparison of particulate matter measurements from IoT sensors in the library and cafeteria.",
-    tags: ["Quantitative Research", "Data Analysis", "IoT"],
+      "Led a group research project comparing particulate matter in a campus library and cafeteria using historical IoT sensor readings.",
+    tags: [
+      "Quantitative Research",
+      "Data Analysis",
+      "Python",
+      "IoT Sensor Data",
+      "CSV",
+    ],
     details:
-      "A QUAMET coursework study comparing particulate matter readings across two indoor environments.",
-    features: [],
+      "A Comparative Analysis of Particulate Matter Concentrations in the Cafeteria and Library of Asia Pacific College was our QUAMET 1 research project. We used secondary, time-stamped sensor records to compare PM1, PM2.5 and PM10 across two indoor environments. As group leader, I also presented our results, discussion, conclusion and recommendations at the final defense.",
+    features: [
+      "Group leadership and research presentation",
+      "Team-based data preparation and analysis using Python",
+      "Descriptive statistics, Shapiro-Wilk and Mann-Whitney U tests",
+      "Comparison of baseline concentrations and time-of-day patterns",
+    ],
     links: [],
-    summaryOnly: true,
   },
 ];
 export const coursework = [
-  {
-    id: "traffic",
-    title: "Traffic Queue Counter",
-    subject: "PEMBEDS",
-    category: "IoT & Hardware",
-    description:
-      "Arduino Uno R4 WiFi coursework involving traffic queue counting.",
-    tags: ["Arduino C/C++"],
-  },
   {
     id: "azure",
     title: "Azure Cloud Computing",
