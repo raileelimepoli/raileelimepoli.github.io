@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Railee Lime A. Policarpio | Portfolio</title>
+    <meta
+      name="description"
+      content="Railee Policarpio, IT student at Asia Pacific College. Selected web development, embedded systems and academic projects."
+    />
+    <meta property="og:title" content="Railee Policarpio | Portfolio" />
+    <meta
+      property="og:description"
+      content="IT student and aspiring developer. Selected projects and coursework."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="author" content="Railee Lime A. Policarpio" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (() => {
+        let theme = "light";
+        try {
+          const saved = localStorage.getItem("portfolio-theme");
+          theme =
+            saved === "dark" || saved === "light"
+              ? saved
+              : matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+        } catch {
+          theme = matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+        }
+        document.documentElement.classList.toggle("dark", theme === "dark");
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <style>
+      html {
+        background: #fff;
+      }
+      html.dark {
+        background: #0b0e14;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
