@@ -2,7 +2,7 @@
 
 A responsive single-page personal portfolio built with React, Vite and Tailwind CSS.
 
-The foundation includes a responsive introduction, navigation, persistent light and dark themes, a reusable component structure and a GitHub Pages deployment workflow. Project and profile data are organized separately from the interface.
+The portfolio includes a responsive introduction, persistent light and dark themes, and an interactive project showcase. Browse featured work by category or search, open case-study details and explore additional coursework. Project and profile data are organized separately from the interface.
 
 ## Local development
 
@@ -33,4 +33,4 @@ npm run build
 
 The production build is generated in `dist/`. GitHub Actions builds and publishes the site to GitHub Pages after changes are merged into `main`. Select GitHub Actions as the Pages source in repository settings.
 
-Intended site: https://raileelimepoli.github.io/
+Live site: https://raileelimepoli.github.io/

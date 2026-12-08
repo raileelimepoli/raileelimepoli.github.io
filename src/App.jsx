@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import ProjectsSection from "./components/ProjectsSection";
 import Footer from "./components/Footer";
 import useTheme from "./hooks/useTheme";
 
@@ -14,6 +15,7 @@ export default function App() {
       <Navbar theme={theme} toggleTheme={toggleTheme} />
       <main id="main-content" tabIndex={-1}>
         <Hero />
+        <ProjectsSection />
       </main>
       <Footer />
     </>

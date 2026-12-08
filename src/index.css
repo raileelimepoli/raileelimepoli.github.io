@@ -215,8 +215,235 @@
       font-size: clamp(100px, 15vw, 195px);
     }
   }
+  .section-head h2 {
+    @apply mt-2.5 text-[clamp(33px,4.5vw,55px)] font-semibold tracking-[-.055em];
+  }
+  .section-head > p {
+    @apply text-sm text-muted md:max-w-[330px];
+  }
+  .category-chip {
+    @apply min-h-[38px] rounded-md border border-line bg-canvas px-2.5 py-2 text-[11px] font-semibold text-muted hover:border-control md:min-h-10 md:px-3 md:text-xs;
+  }
+  .category-chip.selected {
+    @apply border-accent bg-soft text-accent;
+  }
+  .search-input input {
+    @apply min-w-0 flex-1 bg-transparent text-[13px] text-ink outline-none md:w-[145px];
+  }
+  .search-input:focus-within {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .search-input input::placeholder {
+    @apply text-muted;
+  }
+  .project-row {
+    @apply relative flex min-h-[75px] w-full items-center gap-3.5 border-b border-l-[3px] border-line border-l-transparent px-3.5 py-5 text-left transition-colors lg:min-h-[86px];
+  }
+  .project-row.is-active {
+    @apply rounded-sm border-l-accent bg-soft text-accent;
+  }
+  .project-row:not(.is-active):hover {
+    @apply bg-surface;
+  }
+  .project-number {
+    @apply mt-1 self-start text-[11px] text-muted;
+  }
+  .row-info strong {
+    @apply font-display text-xl font-semibold leading-[1.15] tracking-[-.045em];
+  }
+  .row-info > span {
+    @apply text-xs text-muted;
+  }
+  .row-arrow {
+    @apply shrink-0 text-muted;
+  }
+  .is-active .row-arrow {
+    @apply text-accent;
+  }
+  .stage-preview {
+    animation: enter 0.23s ease both;
+  }
+  .project-visual {
+    @apply relative flex min-h-[215px] flex-col justify-between overflow-hidden p-3.5 md:min-h-[230px] md:p-5 lg:min-h-[260px];
+    aspect-ratio: 1.6;
+    color: #173c2b;
+    background: #dceee3;
+  }
+  @media (min-width: 768px) {
+    .project-visual {
+      aspect-ratio: 16/7;
+    }
+  }
+  @media (min-width: 1024px) {
+    .project-visual {
+      aspect-ratio: 16/9;
+    }
+  }
+  .project-visual.receipt {
+    background: #e1edff;
+    color: #1e3d6d;
+  }
+  .project-visual.hardware {
+    background: #d9f1f7;
+    color: #12505d;
+  }
+  .project-visual.research {
+    background: #eeebff;
+    color: #49366a;
+  }
+  .dark .project-visual.store {
+    background: #173c2b;
+    color: #dceee3;
+  }
+  .dark .project-visual.receipt {
+    background: #1c3152;
+    color: #e1edff;
+  }
+  .dark .project-visual.hardware {
+    background: #15343d;
+    color: #d9f1f7;
+  }
+  .dark .project-visual.research {
+    background: #33294b;
+    color: #eeebff;
+  }
+  .visual-top,
+  .visual-bottom {
+    @apply flex justify-between gap-2 text-[8px] font-semibold md:text-[9px];
+  }
+  .visual-bottom {
+    opacity: 0.9;
+  }
+  .visual-center {
+    @apply grid min-w-0 flex-1 place-content-center gap-3 text-center;
+  }
+  .visual-brand {
+    @apply font-display text-[clamp(39px,5vw,63px)] font-bold leading-none tracking-[-.08em];
+  }
+  .visual-brand span {
+    color: #528462;
+  }
+  .dark .visual-brand span {
+    color: #9cc9ae;
+  }
+  .flow-diagram {
+    @apply grid grid-cols-2 gap-1.5 md:grid-cols-4;
+  }
+  .flow-box {
+    @apply flex flex-col gap-0.5 rounded-[5px] border border-[#a7c8b3] bg-[#f6faf6] px-2 py-2 text-[10px] font-semibold leading-tight text-[#173c2b];
+  }
+  .flow-box span {
+    @apply font-mono text-[9px] text-[#416b50];
+  }
+  .receipt-paper {
+    @apply bg-white px-5 py-3.5 text-left text-[9px] text-[#1e3d6d];
+    width: min(230px, 100%);
+    box-shadow: 0 10px 26px #29456c25;
+    transform: rotate(-3deg);
+  }
+  .receipt-brand {
+    @apply font-display text-4xl font-bold leading-none tracking-[-.08em] text-[#233e65];
+  }
+  .receipt-brand span,
+  .receipt-item span {
+    color: #2465dc;
+  }
+  .receipt-line {
+    @apply my-1.5 border-t border-dashed border-[#6b84a8];
+  }
+  .receipt-item {
+    @apply flex justify-between gap-2.5;
+  }
+  .hardware-icon {
+    @apply m-auto grid size-[86px] place-items-center rounded-[18px] border border-[#4b9baa] bg-[#eefcfe] text-[#12505d];
+  }
+  .hardware-visual .hardware-title {
+    @apply font-display text-[25px] leading-[1.13] tracking-[-.045em];
+  }
+  .hardware-visual p,
+  .research-visual p {
+    @apply text-xs;
+  }
+  .research-visual {
+    @apply grid-cols-[1fr_auto_1fr] items-center gap-2.5;
+  }
+  .research-node {
+    @apply rounded-[9px] border border-[#9686c1] bg-white/90 px-4 py-4 font-semibold text-[#49366a];
+  }
+  .comparison-symbol {
+    @apply text-[25px];
+  }
+  .research-visual p {
+    @apply col-span-full;
+  }
+  .stage-copy h3 {
+    @apply my-2.5 text-[29px] font-semibold md:text-[34px];
+  }
+  .stage-copy p {
+    @apply max-w-[590px] text-sm text-muted;
+  }
+  .tags {
+    @apply mt-3.5 flex flex-wrap gap-1.5;
+  }
+  .tags span {
+    @apply rounded-[5px] border border-line bg-surface px-2 py-1 text-[11px] font-medium text-muted;
+  }
+  .coursework-head h3 {
+    @apply text-[23px] font-semibold;
+  }
+  .coursework-head .mono {
+    @apply text-[11px];
+  }
+  .lab-card h4 {
+    @apply my-2 text-xl font-semibold;
+  }
+  .lab-card p {
+    @apply text-[13px] text-muted;
+  }
+  .empty-state h3 {
+    @apply text-[25px];
+  }
+  .empty-state p {
+    @apply mb-5 mt-2.5 text-muted;
+  }
   .footer a:hover {
     @apply text-accent;
+  }
+  .project-dialog {
+    @apply fixed inset-0 m-auto w-full max-w-[min(690px,calc(100%-28px))] overflow-auto rounded-[14px] border border-line bg-canvas text-ink;
+    max-height: min(84vh, 850px);
+    box-shadow: var(--shadow);
+  }
+  .project-dialog::backdrop {
+    background: rgb(4 12 25 / 0.65);
+  }
+  .dialog-inner > .eyebrow {
+    @apply block pr-11;
+  }
+  .dialog-inner h2 {
+    @apply mb-4 mt-2.5 text-[31px] md:text-[38px];
+  }
+  .dialog-inner h3 {
+    @apply mb-3 mt-6 text-[23px];
+  }
+  .feature-list {
+    @apply list-disc pl-6;
+  }
+  .feature-list li {
+    @apply my-1.5;
+  }
+  .timeline {
+    @apply mb-5 grid gap-3;
+  }
+  .timeline li {
+    @apply border-l-2 border-accent pl-3;
+  }
+  .timeline p {
+    @apply mt-1 text-[13px] text-muted;
+  }
+  .timeline a {
+    @apply mt-1 inline-flex items-center gap-1 text-xs text-accent;
   }
 }
 @keyframes enter {
