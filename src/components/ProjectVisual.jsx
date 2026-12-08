@@ -1,6 +1,27 @@
-import Icon from "./Icon";
 export default function ProjectVisual({ project }) {
-  const { visual, title } = project;
+  const { visual, title, screenshots } = project;
+  if (screenshots?.length) {
+    const { src, alt, label, width, height } = screenshots[0];
+    return (
+      <figure className="project-screenshot border-b border-line bg-surface">
+        <div className="flex items-center justify-between gap-2 px-3.5 py-2.5 md:px-5">
+          <span className="eyebrow">ACTUAL APPLICATION</span>
+          <span className="mono text-[10px] text-muted">{label}</span>
+        </div>
+        <img
+          src={src}
+          alt={alt}
+          width={width}
+          height={height}
+          loading="lazy"
+          className="block aspect-[16/10] w-full bg-surface object-contain"
+        />
+        <figcaption className="px-3.5 py-2.5 text-xs text-muted md:px-5">
+          {title} · {label} · Sample data
+        </figcaption>
+      </figure>
+    );
+  }
   return (
     <div
       className={"project-visual " + visual}
@@ -13,60 +34,14 @@ export default function ProjectVisual({ project }) {
           {project.number} / {project.category.toUpperCase()}
         </span>
       </div>
-      {visual === "store" ? (
-        <div className="visual-center store-visual" aria-hidden="true">
-          <div className="visual-brand">
-            Tinda<span>Track</span>
-          </div>
-          <div className="flow-diagram">
-            {["Inventory", "Point of sale", "Receipts", "Customer credit"].map(
-              (label, i) => (
-                <div key={label} className="flow-box">
-                  <span>0{i + 1}</span>
-                  {label}
-                </div>
-              ),
-            )}
-          </div>
+      <div className="visual-center research-visual" aria-hidden="true">
+        <div className="research-node">Library</div>
+        <div aria-hidden="true" className="comparison-symbol">
+          ↔
         </div>
-      ) : visual === "receipt" ? (
-        <div className="visual-center receipt-visual" aria-hidden="true">
-          <div className="receipt-paper">
-            <div className="receipt-brand">
-              Sukli<span>.</span>
-            </div>
-            <span>DAILY EXPENSE TRACKER</span>
-            <div className="receipt-line" />
-            {["Add expenses", "Filter by category", "Track spending"].map(
-              (feature) => (
-                <div className="receipt-item" key={feature}>
-                  {feature}
-                  <span>✓</span>
-                </div>
-              ),
-            )}
-            <div className="receipt-line" />
-            <strong>Organize your day.</strong>
-          </div>
-        </div>
-      ) : visual === "hardware" ? (
-        <div className="visual-center hardware-visual" aria-hidden="true">
-          <div className="hardware-icon">
-            <Icon name="chip" size={58} />
-          </div>
-          <div className="hardware-title">Arduino Uno R4 WiFi</div>
-          <p>Library noise monitoring</p>
-        </div>
-      ) : (
-        <div className="visual-center research-visual" aria-hidden="true">
-          <div className="research-node">Library</div>
-          <div aria-hidden="true" className="comparison-symbol">
-            ↔
-          </div>
-          <div className="research-node">Cafeteria</div>
-          <p>Particulate matter comparison</p>
-        </div>
-      )}
+        <div className="research-node">Cafeteria</div>
+        <p>Particulate matter comparison</p>
+      </div>
       <div className="visual-bottom" aria-hidden="true">
         Summary illustration <span>NOT A SCREENSHOT</span>
       </div>

@@ -2,7 +2,7 @@
 
 A responsive single-page personal portfolio built with React, Vite and Tailwind CSS.
 
-The portfolio includes a responsive introduction, persistent light and dark themes, and an interactive project showcase. Browse featured work by category or search, open case-study details and explore additional coursework. The About, Skills, Education and Contact sections introduce my background, current interests and academic learning. Project and profile data are organized separately from the interface.
+The portfolio includes a responsive introduction, persistent light and dark themes, and an interactive project showcase. Browse featured work by category or search, open case-study details and explore additional coursework. The About, Skills, Education and Contact sections introduce my background, current interests and academic learning. The featured application previews use actual screenshots with sample data. Project and profile data are organized separately from the interface.
 
 ## Local development
 
@@ -26,7 +26,8 @@ npm run build
 - `src/components/` — reusable layout and presentation components
 - `src/hooks/` — theme state and persistence
 - `src/data/` — structured portfolio content and filtering helpers
-- `tests/` — project data and filter tests
+- `public/images/` — portrait and authentic application screenshots
+- `tests/` — project data, filter and media tests
 - `.github/workflows/deploy.yml` — GitHub Pages build and deployment
 
 ## Deployment

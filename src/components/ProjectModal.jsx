@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import Icon from "./Icon";
+import ProjectGallery from "./ProjectGallery";
 export default function ProjectModal({ project, onClose }) {
   const ref = useRef(null);
   const backdropPress = useRef(false);
@@ -48,6 +49,12 @@ export default function ProjectModal({ project, onClose }) {
                 ))}
               </ul>
             </>
+          )}
+          {project.screenshots?.length > 0 && (
+            <ProjectGallery
+              key={project.id}
+              screenshots={project.screenshots}
+            />
           )}
           {project.timeline && (
             <>

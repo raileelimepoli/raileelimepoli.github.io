@@ -33,22 +33,20 @@ export default function Hero() {
           </a>
         </div>
       </div>
-      <div className="identity-panel relative isolate flex min-h-[220px] flex-col overflow-hidden rounded-2xl border border-line bg-soft p-4 md:min-h-[300px] md:p-[22px]">
+      <div className="identity-panel relative isolate flex min-h-[310px] min-w-0 w-full flex-col overflow-hidden rounded-2xl border border-line bg-soft p-4 md:min-h-[300px] md:p-[22px]">
         <div className="panel-top z-10 flex justify-between gap-2 text-[10px] font-semibold text-accent">
           <span>PERSONAL PORTFOLIO</span>
           <span>RLP / 26</span>
         </div>
-        <div
-          className="identity-art relative grid flex-1 place-items-center overflow-hidden"
-          aria-hidden="true"
-        >
-          <div className="orbit orbit-1" />
-          <div className="orbit orbit-2" />
-          <div className="orbit orbit-3" />
-          <span className="monogram">
-            R<span>.</span>
-          </span>
-          <span className="orbit-dot" />
+        <div className="identity-art relative my-3 flex flex-1 overflow-hidden rounded-lg bg-surface md:my-4">
+          <img
+            src="/images/railee-portrait.jpg"
+            alt="Railee Lime A. Policarpio wearing a white shirt and black trousers"
+            width={960}
+            height={960}
+            fetchPriority="high"
+            className="absolute inset-0 size-full object-cover object-top"
+          />
         </div>
         <div className="panel-bottom z-10 flex items-end justify-between gap-2 border-t border-decor pt-4">
           <div>

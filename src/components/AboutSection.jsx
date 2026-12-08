@@ -14,7 +14,7 @@ export default function AboutSection() {
             A little about me<span className="blue">.</span>
           </h2>
         </div>
-        <p>Learning through hands-on experience.</p>
+        <p>From classroom concepts to practical work.</p>
       </div>
       <div className="about-layout grid grid-cols-1 gap-[18px] md:grid-cols-[1.2fr_.8fr]">
         <article className="about-bio rounded-xl border border-line p-[22px] md:p-7">
